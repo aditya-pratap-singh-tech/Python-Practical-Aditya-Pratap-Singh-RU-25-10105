@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+ORD1001,2026-01-05,North,Electronics,Wireless Mouse,5,799.0,3995.0
+ORD1002,2026-01-06,South,Furniture,Study Desk,2,6500.0,12350.0
+ORD1003,2026-01-07,East,Stationery,Notebook Pack,4,240.0,960.0
+ORD1004,2026-01-08,West,Electronics,USB-C Hub,4,1450.0,5800.0
+ORD1005,2026-01-09,East,Electronics,Mechanical Keyboard,3,2800.0,8400.0
+ORD1006,2026-01-10,South,Stationery,Gel Pen Set,12,1400.0,16800.0
+ORD1007,2026-01-11,North,Furniture,Ergonomic Chair,1,8900.0,8900.0
+ORD1008,2026-01-12,East,Electronics,Desk Lamp,6,950.0,5700.0
+ORD1009,2026-01-13,West,Stationery,Planner 2026,8,320.0,2560.0
+ORD1010,2026-01-14,North,Electronics,Bluetooth Speaker,3,2200.0,6600.0
+ORD1011,2026-01-15,South,Electronics,Webcam HD,4,1950.0,7800.0
+ORD1012,2026-01-16,East,Furniture,Monitor Stand,4,1350.0,5400.0
+ORD1013,2026-01-17,West,Furniture,Bookshelf,2,1400.0,2800.0
+ORD1014,2026-01-18,North,Stationery,Highlighter Set,10,180.0,1800.0
+ORD1015,2026-01-19,South,Electronics,SSD 1TB,2,5400.0,10260.0
+ORD1016,2026-01-20,East,Electronics,Power Bank,5,1299.0,6495.0

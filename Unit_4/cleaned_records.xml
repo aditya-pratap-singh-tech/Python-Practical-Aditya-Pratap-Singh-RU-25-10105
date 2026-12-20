@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StudentETLReport threshold="75.0">
+  <SummaryStatistics>
+    <TotalRecords>12</TotalRecords>
+    <OverallMean>77.46</OverallMean>
+    <OverallMin>48.0</OverallMin>
+    <OverallMax>95.0</OverallMax>
+    <BranchSummary>
+      <Branch name="AI-DS">
+        <Count>3</Count>
+        <Mean>91.0</Mean>
+        <Min>86.0</Min>
+        <Max>95.0</Max>
+      </Branch>
+      <Branch name="CSE">
+        <Count>3</Count>
+        <Mean>79.67</Mean>
+        <Min>71.0</Min>
+        <Max>88.5</Max>
+      </Branch>
+      <Branch name="ECE">
+        <Count>3</Count>
+        <Mean>76.83</Mean>
+        <Min>64.0</Min>
+        <Max>90.5</Max>
+      </Branch>
+      <Branch name="IT">
+        <Count>3</Count>
+        <Mean>62.33</Mean>
+        <Min>48.0</Min>
+        <Max>83.5</Max>
+      </Branch>
+    </BranchSummary>
+  </SummaryStatistics>
+  <FilteredRecords count="8">
+    <Record id="101">
+      <Name>Aarav Mehta</Name>
+      <Branch>CSE</Branch>
+      <Score>88.50</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="102">
+      <Name>Diya Nair</Name>
+      <Branch>AI-DS</Branch>
+      <Score>92.00</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="104">
+      <Name>Sneha Verma</Name>
+      <Branch>CSE</Branch>
+      <Score>79.50</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="106">
+      <Name>Ananya Iyer</Name>
+      <Branch>AI-DS</Branch>
+      <Score>95.00</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="107">
+      <Name>Vivaan Joshi</Name>
+      <Branch>ECE</Branch>
+      <Score>76.00</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="108">
+      <Name>Ishita Patel</Name>
+      <Branch>IT</Branch>
+      <Score>83.50</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="110">
+      <Name>Meera Singh</Name>
+      <Branch>AI-DS</Branch>
+      <Score>86.00</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="112">
+      <Name>Nandini Das</Name>
+      <Branch>ECE</Branch>
+      <Score>90.50</Score>
+      <Status>Pass</Status>
+    </Record>
+  </FilteredRecords>
+</StudentETLReport>

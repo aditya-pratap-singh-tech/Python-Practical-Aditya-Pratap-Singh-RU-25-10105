@@ -1,0 +1,94 @@
+{
+    "filter_threshold_score": 75.0,
+    "summary_statistics": {
+        "total_records": 12,
+        "overall_mean": 77.46,
+        "overall_min": 48.0,
+        "overall_max": 95.0,
+        "branch_summary": {
+            "AI-DS": {
+                "count": 3,
+                "mean": 91.0,
+                "min": 86.0,
+                "max": 95.0
+            },
+            "CSE": {
+                "count": 3,
+                "mean": 79.67,
+                "min": 71.0,
+                "max": 88.5
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 76.83,
+                "min": 64.0,
+                "max": 90.5
+            },
+            "IT": {
+                "count": 3,
+                "mean": 62.33,
+                "min": 48.0,
+                "max": 83.5
+            }
+        }
+    },
+    "filtered_count": 8,
+    "filtered_records": [
+        {
+            "ID": 101,
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 88.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": 102,
+            "Name": "Diya Nair",
+            "Branch": "AI-DS",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 104,
+            "Name": "Sneha Verma",
+            "Branch": "CSE",
+            "Score": 79.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": 106,
+            "Name": "Ananya Iyer",
+            "Branch": "AI-DS",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 107,
+            "Name": "Vivaan Joshi",
+            "Branch": "ECE",
+            "Score": 76.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 108,
+            "Name": "Ishita Patel",
+            "Branch": "IT",
+            "Score": 83.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": 110,
+            "Name": "Meera Singh",
+            "Branch": "AI-DS",
+            "Score": 86.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 112,
+            "Name": "Nandini Das",
+            "Branch": "ECE",
+            "Score": 90.5,
+            "Status": "Pass"
+        }
+    ]
+}

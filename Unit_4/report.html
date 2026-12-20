@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Structured Data ETL Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; background: #f8fafc; color: #1e293b; }
+    h1, h2 { color: #0f172a; }
+    .meta { margin-bottom: 20px; color: #475569; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 28px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    th, td { padding: 10px 14px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #1e3a8a; color: #ffffff; }
+    tr:hover { background: #f1f5f9; }
+    .badge { background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 12px; font-size: 0.85em; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Structured Data ETL Pipeline Report</h1>
+  <p class="meta">
+    Total Records: <strong>12</strong> |
+    Overall Mean: <strong>77.46</strong> |
+    Min/Max: <strong>48.0 / 95.0</strong> |
+    Filter Threshold: <strong>Score &ge; 75.0</strong>
+  </p>
+
+  <h2>Branch Summary Statistics</h2>
+  <table>
+    <thead>
+      <tr><th>Branch</th><th>Count</th><th>Mean Score</th><th>Min Score</th><th>Max Score</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>AI-DS</td><td>3</td><td>91.00</td><td>86.00</td><td>95.00</td></tr>
+<tr><td>CSE</td><td>3</td><td>79.67</td><td>71.00</td><td>88.50</td></tr>
+<tr><td>ECE</td><td>3</td><td>76.83</td><td>64.00</td><td>90.50</td></tr>
+<tr><td>IT</td><td>3</td><td>62.33</td><td>48.00</td><td>83.50</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Filtered Records (Score &ge; 75.0)</h2>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>101</td><td>Aarav Mehta</td><td>CSE</td><td>88.50</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>102</td><td>Diya Nair</td><td>AI-DS</td><td>92.00</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>104</td><td>Sneha Verma</td><td>CSE</td><td>79.50</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>106</td><td>Ananya Iyer</td><td>AI-DS</td><td>95.00</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>107</td><td>Vivaan Joshi</td><td>ECE</td><td>76.00</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>108</td><td>Ishita Patel</td><td>IT</td><td>83.50</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>110</td><td>Meera Singh</td><td>AI-DS</td><td>86.00</td><td><span class='badge'>Pass</span></td></tr>
+<tr><td>112</td><td>Nandini Das</td><td>ECE</td><td>90.50</td><td><span class='badge'>Pass</span></td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
